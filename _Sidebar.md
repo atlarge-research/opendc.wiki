@@ -2,3 +2,4 @@
 # OpenDC
 
 - [Home](home)
+- [Publications](publications)
