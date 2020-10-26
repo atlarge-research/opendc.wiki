@@ -14,6 +14,15 @@ This page contains publications related to OpenDC or publications that have used
 
 # Students using OpenDC
 
-1. [A Systematic Design Space Exploration of Datacenter Schedulers](https://repository.tudelft.nl/islandora/object/uuid:20478016-cc7d-4c87-aa12-25b46f511277/datastream/OBJ/download)  
+1. [Capelin: Fast Data-Driven Capacity Planning for Cloud Datacenters](https://repository.tudelft.nl/islandora/object/uuid:d6d50861-86a3-4dd3-a13f-42d84db7af66?collection=education)  
+   **Master Thesis, 2020**  
+   Georgios Andreadis
+1. [OpenDC Serverless: Design, Implementation and Evaluation of a FaaS Platform Simulator](https://zenodo.org/record/4046675)  
+   **Bachelor Thesis, 2020**  
+   Soufiane Jounaid
+1. LEGO, but with Servers: Creating the Building Blocks to Design and Simulate Datacenters  
+   **Bachelor Thesis, 2020**  
+   Jacob Burley
+1. [A Systematic Design Space Exploration of Datacenter Schedulers](https://repository.tudelft.nl/islandora/object/uuid%3A20478016-cc7d-4c87-aa12-25b46f511277?collection=education)  
    **Bachelor Thesis, 2019**  
-   Fabian S. Mastenbroek (Supervision: Georgios Andreadis, Alexandru Iosup)
+   Fabian S. Mastenbroek
