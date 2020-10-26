@@ -16,4 +16,4 @@ This page contains publications related to OpenDC or publications that have used
 
 1. [A Systematic Design Space Exploration of Datacenter Schedulers](https://repository.tudelft.nl/islandora/object/uuid:20478016-cc7d-4c87-aa12-25b46f511277/datastream/OBJ/download)  
    **Bachelor Thesis, 2019**  
-   Fabian S. Mastenbroek, Georgios Andreadis
+   Fabian S. Mastenbroek (Supervision: Georgios Andreadis, Alexandru Iosup)
